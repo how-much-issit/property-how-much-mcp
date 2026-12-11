@@ -3,8 +3,25 @@
     "name": "sg.propertyhowmuch/property-how-much",
     "title": "Property How Much",
     "description": "Singapore condo and EC sale prices from URA records: sales, sets, resale profit, comparisons.",
+    "repository": {
+        "url": "https://github.com/how-much-issit/property-how-much-mcp",
+        "source": "github"
+    },
     "version": "2.0.0",
     "websiteUrl": "https://www.propertyhowmuch.sg/mcp",
-    "icons": [{ "src": "https://www.propertyhowmuch.sg/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
-    "remotes": [{ "type": "streamable-http", "url": "https://mcp.propertyhowmuch.sg/mcp" }]
+    "icons": [
+        {
+            "src": "https://www.propertyhowmuch.sg/icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "512x512"
+            ]
+        }
+    ],
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://mcp.propertyhowmuch.sg/mcp"
+        }
+    ]
 }
