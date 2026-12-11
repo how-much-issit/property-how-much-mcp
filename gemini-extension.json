@@ -1,0 +1,9 @@
+{
+    "name": "property-how-much",
+    "version": "2.0.0",
+    "description": "Singapore condo and EC sale prices from URA records: sales, sets, resale profit and loss, comparisons.",
+    "mcpServers": {
+        "property-how-much": { "httpUrl": "https://mcp.propertyhowmuch.sg/mcp" }
+    },
+    "contextFileName": "GEMINI.md"
+}

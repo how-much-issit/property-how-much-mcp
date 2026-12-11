@@ -1,0 +1,10 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "sg.propertyhowmuch/property-how-much",
+    "title": "Property How Much",
+    "description": "Singapore condo and EC sale prices from URA records: sales, sets, resale profit, comparisons.",
+    "version": "2.0.0",
+    "websiteUrl": "https://www.propertyhowmuch.sg/mcp",
+    "icons": [{ "src": "https://www.propertyhowmuch.sg/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+    "remotes": [{ "type": "streamable-http", "url": "https://mcp.propertyhowmuch.sg/mcp" }]
+}

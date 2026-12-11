@@ -1,0 +1,16 @@
+{
+    "name": "property-how-much",
+    "displayName": "Property How Much",
+    "version": "2.0.0",
+    "description": "Singapore condo and EC sale prices from URA records: the sales of any condo, sets near a station or in an area, resale profit and loss, and side-by-side comparisons.",
+    "author": { "name": "Property How Much", "email": "hello@propertyhowmuch.sg", "url": "https://www.propertyhowmuch.sg" },
+    "homepage": "https://www.propertyhowmuch.sg/mcp",
+    "repository": "https://github.com/how-much-issit/property-how-much-mcp",
+    "license": "MIT",
+    "keywords": ["singapore", "property", "condo", "real-estate", "ura", "mcp"],
+    "icon": "./assets/logo.png",
+    "documentationUrl": "https://www.propertyhowmuch.sg/mcp",
+    "supportUrl": "https://www.propertyhowmuch.sg/mcp",
+    "privacyPolicyUrl": "https://www.propertyhowmuch.sg/privacy-policy",
+    "termsOfServiceUrl": "https://www.propertyhowmuch.sg/tos"
+}

@@ -1,0 +1,5 @@
+{
+    "mcpServers": {
+        "property-how-much": { "type": "http", "url": "https://mcp.propertyhowmuch.sg/mcp" }
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "name": "property-how-much",
+    "owner": {
+        "name": "Property How Much",
+        "email": "hello@propertyhowmuch.sg"
+    },
+    "metadata": {
+        "description": "The Property How Much plugin: Singapore condo and EC sale prices from URA records."
+    },
+    "plugins": [
+        {
+            "name": "property-how-much",
+            "source": "./",
+            "description": "Singapore condo and EC sale prices from URA records, in Claude."
+        }
+    ]
+}
