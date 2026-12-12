@@ -98,6 +98,10 @@ Add to `~/.config/muse/settings.json` (it must contain `"schema_version": 1`):
 
 Then run `muse mcp login property-how-much`.
 
+### Raycast
+
+Run the **Install MCP Server** command. Choose the HTTP transport, enter `https://mcp.propertyhowmuch.sg/mcp`, save, then select **Sign In**.
+
 ### ChatGPT, Perplexity, Windsurf, Cline and more
 
 The steps for each app are on [propertyhowmuch.sg/mcp](https://www.propertyhowmuch.sg/mcp#connect).
