@@ -1,5 +1,7 @@
 # Property How Much MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-how-much-issit-property-how-much-mcp-e460f5cc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-how-much-issit-property-how-much-mcp-e460f5cc)
+
 **[propertyhowmuch.sg/mcp](https://www.propertyhowmuch.sg/mcp)**: ask your AI app what Singapore condos and ECs really sold for.
 
 Property How Much has the sale prices of every Singapore private condo and executive condo (EC), from URA's records of private home sales, updated daily. This repository holds the plugin files for the AI apps that take plugins. The server itself is remote:
