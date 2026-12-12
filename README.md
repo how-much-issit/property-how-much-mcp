@@ -55,6 +55,24 @@ Add this repository as a plugin, or add the server to `~/.cursor/mcp.json`:
 { "mcpServers": { "property-how-much": { "url": "https://mcp.propertyhowmuch.sg/mcp" } } }
 ```
 
+### GitHub Copilot CLI
+
+```
+copilot plugin install how-much-issit/property-how-much-mcp
+```
+
+Copilot reads `plugin.json` and `mcp.json` (the Agent Plugins format). The server asks you to sign in with your Property How Much account.
+
+### VS Code
+
+[Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522property-how-much%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.propertyhowmuch.sg%252Fmcp%2522%257D) or [install in VS Code Insiders](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522property-how-much%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.propertyhowmuch.sg%252Fmcp%2522%257D). VS Code opens the server's details; select Install, then sign in.
+
+Or add it to `.vscode/mcp.json`:
+
+```json
+{ "servers": { "property-how-much": { "type": "http", "url": "https://mcp.propertyhowmuch.sg/mcp" } } }
+```
+
 ### Gemini CLI
 
 ```
@@ -80,7 +98,7 @@ Add to `~/.config/muse/settings.json` (it must contain `"schema_version": 1`):
 
 Then run `muse mcp login property-how-much`.
 
-### ChatGPT, Perplexity, VS Code, Windsurf, Cline and more
+### ChatGPT, Perplexity, Windsurf, Cline and more
 
 The steps for each app are on [propertyhowmuch.sg/mcp](https://www.propertyhowmuch.sg/mcp#connect).
 
@@ -89,6 +107,7 @@ The steps for each app are on [propertyhowmuch.sg/mcp](https://www.propertyhowmu
 | File | For |
 | --- | --- |
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json` | Claude Code plugin |
+| `plugin.json`, `mcp.json` | Agent Plugins format: GitHub Copilot, VS Code and other clients that read it |
 | `.cursor-plugin/plugin.json`, `mcp.json` | Cursor plugin |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
 | `skills/singapore-condo-prices/SKILL.md` | The skill that tells the AI which tool to call |

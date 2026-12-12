@@ -1,0 +1,11 @@
+{
+    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name": "property-how-much",
+    "version": "2.0.0",
+    "description": "Sale prices of Singapore private condos and executive condos, from URA records.",
+    "author": { "name": "Property How Much", "email": "hello@propertyhowmuch.sg", "url": "https://www.propertyhowmuch.sg" },
+    "homepage": "https://www.propertyhowmuch.sg/mcp",
+    "repository": "https://github.com/how-much-issit/property-how-much-mcp",
+    "license": "MIT",
+    "keywords": ["singapore", "property", "condo", "real-estate", "ura", "mcp"]
+}
