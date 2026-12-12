@@ -102,6 +102,12 @@ Then run `muse mcp login property-how-much`.
 
 Run the **Install MCP Server** command. Choose the HTTP transport, enter `https://mcp.propertyhowmuch.sg/mcp`, save, then select **Sign In**.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=property-how-much&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.propertyhowmuch.sg%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Select the badge to add the server to Kiro, then sign in when Kiro asks.
+
 ### ChatGPT, Perplexity, Windsurf, Cline and more
 
 The steps for each app are on [propertyhowmuch.sg/mcp](https://www.propertyhowmuch.sg/mcp#connect).
